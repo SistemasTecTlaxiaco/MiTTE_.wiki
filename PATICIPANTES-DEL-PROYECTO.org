@@ -1,0 +1,6 @@
+| *Nombre *|* Rol *|
+| ------------- | ------------- |
+| Jaciel García Santiago  | Líder y programador |
+| Marcos Jonathan García Núñez  | Diseñador|
+| Antonio Cruz Chávez| Analista|
+| David Juan Feria Ortiz  | Tester  |
