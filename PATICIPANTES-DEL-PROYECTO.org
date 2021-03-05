@@ -1,5 +1,5 @@
-| *Nombre *|* Rol *|
-| Jaciel García Santiago  | Líder y programador |
-| Marcos Jonathan García Núñez  | Diseñador|
-| Antonio Cruz Chávez| Analista|
-| David Juan Feria Ortiz  | Tester  |
+| *Nombre *| * Rol *|
+| Jaciel García Santiago  | Líder y programador :computer: |
+| Marcos Jonathan García Núñez  | Diseñador :sparkles:|
+| Antonio Cruz Chávez| Analista :question:|
+| David Juan Feria Ortiz  | Tester :mag: |
