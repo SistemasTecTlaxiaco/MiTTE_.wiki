@@ -5,8 +5,8 @@ Si está buscando más información sobre el uso de nuestra Aplicación, consult
 ## LOGOTIPO DE EMPRESA Y DE PROYECTO
 
 ## PARTICIPANTES DEL PROYECTO
-| *Nombre* |  *Rol* |
-| Jaciel García Santiago  | Líder y programador :computer: |
+| *Nombre*                      |  *Rol* |
+| Jaciel García Santiago        | Líder y programador :computer: |
 | Marcos Jonathan García Núñez  | Diseñador :sparkles:|
-| Antonio Cruz Chávez| Analista :question:|
-| David Juan Feria Ortiz  | Tester :mag: |
+| Antonio Cruz Chávez           | Analista :question:|
+| David Juan Feria Ortiz        | Tester :mag: |
