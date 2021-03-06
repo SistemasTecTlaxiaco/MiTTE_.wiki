@@ -6,6 +6,7 @@ Si está buscando más información sobre el uso de nuestra Aplicación, consult
 
 ## PARTICIPANTES DEL PROYECTO
 | *Nombre*                      |  *Rol* |
+| --- | --- |
 | Jaciel García Santiago        | Líder y programador :computer: |
 | Marcos Jonathan García Núñez  | Diseñador :sparkles:|
 | Antonio Cruz Chávez           | Analista :question:|
