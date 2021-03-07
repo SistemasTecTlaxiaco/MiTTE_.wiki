@@ -5,7 +5,7 @@ Si está buscando más información sobre el uso de nuestra Aplicación, consult
 ***
 
 ## LOGOTIPO DE EMPRESA Y DE PROYECTO
-![Logo Empresa](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/ByteTown.png)         '' '' ![Logotipo Proyecto](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/MiTTE-4.png)
+![Logo Empresa](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/ByteTown.png)      ![Logotipo Proyecto](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/MiTTE-4.png)
 ***
 
 
@@ -14,5 +14,5 @@ Si está buscando más información sobre el uso de nuestra Aplicación, consult
 | --- | --- |
 | Jaciel García Santiago        | Líder y programador :computer: |
 | Marcos Jonathan García Núñez  | Diseñador :sparkles:|
-| Antonio Cruz Chávez           | Analista :question:|
+| @antoniio Antonio Cruz Chávez           | Analista :question:|
 | David Juan Feria Ortiz        | Tester :mag: |
