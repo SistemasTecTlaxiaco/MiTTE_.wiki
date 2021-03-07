@@ -5,7 +5,7 @@ Si está buscando más información sobre el uso de nuestra Aplicación, consult
 ***
 
 ## LOGOTIPO DE EMPRESA Y DE PROYECTO
-![Logo Empresa](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/ByteTown.png)  ![Logotipo Proyecto](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/MiTTE4.png)
+![Logo Empresa](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/ByteTown.png)  ![Logotipo Proyecto](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/MiTTE1.png)
 ***
 
 
