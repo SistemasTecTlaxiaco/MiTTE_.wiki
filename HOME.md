@@ -12,7 +12,7 @@ Si está buscando más información sobre el uso de nuestra Aplicación, consult
 ## PARTICIPANTES DEL PROYECTO
 | *Nombre*                      |  *Rol* |
 | --- | --- |
-| Jaciel García Santiago        | Líder y programador :computer: |
-| Marcos Jonathan García Núñez  | Diseñador :sparkles:|
-| Antonio Cruz Chávez           | Analista :question:|
-| David Juan Feria Ortiz        | Tester :mag: |
+| [Jaciel García Santiago](https://github.com/Jaci14)         | Líder y programador :computer: |
+| [Marcos Jonathan García Núñez](https://github.com/MarcosJonathan17)   | Diseñador :sparkles:|
+| [Antonio Cruz Chávez](https://github.com/antoniio)           | Analista :question:|
+| [David Juan Feria Ortiz](https://github.com/DavidFeria01)    | Tester :mag: |
