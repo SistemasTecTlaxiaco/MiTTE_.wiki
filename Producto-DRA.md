@@ -83,19 +83,18 @@ El sistema debe de implementar plugin que permitan su compatibilidad con navegad
 
 ***
 # DIAGRAMAS DE CLASES
-
+![Diagrama de clases](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Diagrama%20de%20clases.bmp)
 ***
 
 # DIAGRAMAS DE SECUENCIAS
-
+![Diagrama de secuencia](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/WhatsApp%20Image%202021-03-08%20at%2011.19.05%20AM.jpeg)
 ***
-
 # VISTA DE DATOS
 
 ***
 
 # DIAGRAMA DE COMPONENTES 
-
+![Diagrama de componente](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/WhatsApp%20Image%202021-04-20%20at%207.21.30%20PM.jpeg)
 ***
 
 # DIAGRAMA DE ESTADOS
@@ -103,7 +102,7 @@ El sistema debe de implementar plugin que permitan su compatibilidad con navegad
 ***
 
 # DIAGRAMA DE DESPLIEGUE
-
+![Diagrama de despliegue](Wiki-imagenes/WhatsApp Image 2021-04-20 at 7.21.19 PM (1).jpeg)
 ***
 
 # VISTA MODELO-CONTROLADOR
