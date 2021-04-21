@@ -57,10 +57,9 @@ Las restricciones de arquitectura son aquellas limitaciones derivadas de las tec
 | Negocio | Es importante mantener una constante comunicación tanto con el cliente como con el equipo de desarrolla para ser rentable el sistema a corto y a largo plazo, y así mantener un impacto positivo al sector que esta dirigido (en este caso a instituciones), en este caso, El sistema debe de emplearse como un complemento al Aula Virtual del Instituto Tecnológico de Tlaxiaco, ya que se pretende que esta funja como una herramienta de apoyo docente y como un espacio educativo para la consulta de información a través de proyectos educativos.|
 | Desarrollo |El sistema debe ser desarrollado en PHP, JavaScript y MySQL por motivos de compatibilidad del servidor y navegador web con los lenguajes ya mencionados. De igual manera, se debe de utilizar Framework y bibliotecas compatibles con las tecnologías de desarrollo para la correcta optimización y estructuración de la plataforma web|
 | Tiempo | El sistema debe de cumplir con el plazo establecido y acordado con el cliente, la primera versión debe terminada en los próximos 2 meses|
-| Consideraciones de diseño | RNF-08 Usabilidad                                                                                                  El sistema debe de ser amable con el usuario y fácil de usar, esta debe ser diseñada de una practica para que el usuario comprenda de manera inmediata la funcionalidad del sistema.                                                                                                          
-EL sistema debe de considerar una arquitectura vista-controlador con una arquitectura lógica de dos capas.                                       El sistema debe ser simple, minimalista, funcional y elegante, sin utilizar colores sofocantes que dañen la vista del usuario.
+| Consideraciones de diseño | RNF-08 Usabilidad                                                     El sistema debe de ser amable con el usuario y fácil de usar, esta debe ser diseñada de una practica para que el usuario comprenda de manera inmediata la funcionalidad del sistema.                                                                                           EL sistema debe de considerar una arquitectura vista-controlador con una arquitectura lógica de dos capas.                                       El sistema debe ser simple, minimalista, funcional y elegante, sin utilizar colores sofocantes que dañen la vista del usuario.
 El sistema debe estar desarrollado con angular 10.1.4 y laravel 8.7.0​ 30 o versiones mas recientes|
-| Rendimiento| RNF-01 Eficiencia                                                                                                                 el sistema debe ser eficiente con un alto desempeño en cuanto rendimiento, consumo de recursos y otras operaciones.                            RNF-02 Tiempo de respuesta                                                                                                                       El sistema debe de tener un buen rendimiento en cuanto tiempo de respuesta, debe de responder en por lo menos 3 segundos.                       RNF-04 Robustez                                                                                                                                  El sistema debe de tener la capacidad para recuperarse, restablecer el nivel de rendimiento y recuperar los datos afectados durante un fallo. |
+| Rendimiento| RNF-01 Eficiencia                                                                  el sistema debe ser eficiente con un alto desempeño en cuanto rendimiento, consumo de recursos y otras operaciones.                            RNF-02 Tiempo de respuesta                                                                                                                       El sistema debe de tener un buen rendimiento en cuanto tiempo de respuesta, debe de responder en por lo menos 3 segundos.                       RNF-04 Robustez                                                                              El sistema debe de tener la capacidad para recuperarse, restablecer el nivel de rendimiento y recuperar los datos afectados durante un fallo. |
 | Soporte| El sistema debe de correr sobre cualquier navegador usando el protocolo www y http en su versión mas actual. El sistema debe de implementar plugin que permitan su compatibilidad con navegadores|
 | Costos| El sistema no debe de sobrepasar el presupuesto establecido en el costo del producto, en caso de contratiempos o eventos no presupuestados (como la caída del peso nacional) se debe de consultar con el cliente sobre la posible eliminación de servicios que causes un costo mayor o sobre la ampliación del presupuesto|
 
@@ -73,9 +72,45 @@ Como primera instancia, se definió una paleta de colores que van de acuerdo a l
 ![Colores](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/colores.png)
 
 ## VISTA DE INICIO DE SESION
+Como pagina inicial, se opto por direccionar al usuario a la pagina de inicio de sesión, la cual contiene un formulario con los campos o controladores (input) "correo electrónico" y  "contraseña", en este caso, se opto por un diseño básico el cual contendrá el logotipo de institucional y el logotipo de la aplicación, de igual manera se puede ver a simple vista el botón de inicio de sesión (la cual, permitirá loguear al usuario) y un enlace de hipervínculo en caso de que el usuario haya olvidado su contraseña (esto para facilitar el acceso a la plataforma).  
+
+![login](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/login1.png)
 
 ## VISTA DE PAGINA DE INICIO
+En la pagina de inicio se tendrá una pequeña introducción del objetivo de la plataforma, así como una vista previa de (a través un componente de carretes) de los archivos mas destacado y cursos mejor valorados de la plataforma para incitar al alumno a visitar dicha publicación. 
+
+![pagina principal](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Principal.png)
+
 ## VISTA GENERAL DEL PRODUCTO
+A continuación, mostraremos cada uno de los componentes que conforman la plataforma para la navegación, la visualización de archivos y la modificación de los mismo.  
+
+![Recuperar contraseña](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Contrase%C3%B1a1.png)
+
+![Registro](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Registro.png)
+
+![principal](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Principal.png)
+
+![Barra](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Barra.png)
+
+![Archivos principal](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/ArchivoPrincipal.png)
+
+![Sección archivos](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Archivos1.png)
+
+![Sección curso](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/SesionCurso.png)
+
+![Historial](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/SeccionHistorial.png)
+
+![sección notificaciones](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Notificaciones.png)
+
+![Menú despegable](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/MenuDesplegable.png)
+
+![Configuración cuenta](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Configuracion%20cuenta.png)
+
+![Editar Fotografía ](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/EditarFotografia.png)
+
+![Información básica](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Informacion%20basica.png)
+
+![Pagina de Postgrados](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Posgrados.png)
 
 ***
 # DIAGRAMAS DE CLASES
