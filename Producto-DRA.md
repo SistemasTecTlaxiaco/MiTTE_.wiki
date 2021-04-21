@@ -67,8 +67,13 @@ El sistema debe estar desarrollado con angular 10.1.4 y laravel 8.7.0​ 30 o ve
 ***
 # INTERFAZ GRAFICA (Mockups en adobe XD)
 
-***
+## COLORES
+Como primera instancia, se definió una paleta de colores que van de acuerdo a los logotipos representativos del Instituto Tecnológico de Tlaxiaco, conservando a si la esencia de la misma y preservando los valores institucionales que definen a cada individuo (estudiante o profesor) de esta institución. Para obtener una percepción de la misma, se le consulto previamente al cliente del proyecto sobre el uso de la paleta de colores (combinaciones, estilos y tendencias) y se adaptaron a sus recomendaciones para satisfacer sus necesidades (conservando el estilo y la elegancia de la misma) primarias y con ello entregar un producto de calidad. 
+
+![Colores](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/colores.png)
+
 ## VISTA DE INICIO DE SESION
+
 ## VISTA DE PAGINA DE INICIO
 ## VISTA GENERAL DEL PRODUCTO
 
