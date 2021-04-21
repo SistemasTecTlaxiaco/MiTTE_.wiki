@@ -57,12 +57,10 @@ Las restricciones de arquitectura son aquellas limitaciones derivadas de las tec
 | Negocio | Es importante mantener una constante comunicación tanto con el cliente como con el equipo de desarrolla para ser rentable el sistema a corto y a largo plazo, y así mantener un impacto positivo al sector que esta dirigido (en este caso a instituciones), en este caso, El sistema debe de emplearse como un complemento al Aula Virtual del Instituto Tecnológico de Tlaxiaco, ya que se pretende que esta funja como una herramienta de apoyo docente y como un espacio educativo para la consulta de información a través de proyectos educativos.|
 | Desarrollo |El sistema debe ser desarrollado en PHP, JavaScript y MySQL por motivos de compatibilidad del servidor y navegador web con los lenguajes ya mencionados. De igual manera, se debe de utilizar Framework y bibliotecas compatibles con las tecnologías de desarrollo para la correcta optimización y estructuración de la plataforma web|
 | Tiempo | El sistema debe de cumplir con el plazo establecido y acordado con el cliente, la primera versión debe terminada en los próximos 2 meses|
-| Consideraciones de diseño | RNF-08 Usabilidad 
-El sistema debe de ser amable con el usuario y fácil de usar, esta debe ser diseñada de una practica para que el usuario comprenda de manera inmediata la funcionalidad del sistema.
-EL sistema debe de considerar una arquitectura vista-controlador con una arquitectura lógica de dos capas.
-El sistema debe ser simple, minimalista, funcional y elegante, sin utilizar colores sofocantes que dañen la vista del usuario.
+| Consideraciones de diseño | RNF-08 Usabilidad                                                                                                  El sistema debe de ser amable con el usuario y fácil de usar, esta debe ser diseñada de una practica para que el usuario comprenda de manera inmediata la funcionalidad del sistema.                                                                                                          
+EL sistema debe de considerar una arquitectura vista-controlador con una arquitectura lógica de dos capas.                                       El sistema debe ser simple, minimalista, funcional y elegante, sin utilizar colores sofocantes que dañen la vista del usuario.
 El sistema debe estar desarrollado con angular 10.1.4 y laravel 8.7.0​ 30 o versiones mas recientes|
-| Rendimiento| RNF-01 Eficiencia: el sistema debe ser eficiente con un alto desempeño en cuanto rendimiento, consumo de recursos y otras operaciones. RNF-02 Tiempo de respuesta: El sistema debe de tener un buen rendimiento en cuanto tiempo de respuesta, debe de responder en por lo menos 3 segundos. RNF-04 Robustez: El sistema debe de tener la capacidad para recuperarse, restablecer el nivel de rendimiento y recuperar los datos afectados durante un fallo. |
+| Rendimiento| RNF-01 Eficiencia                                                                                                                 el sistema debe ser eficiente con un alto desempeño en cuanto rendimiento, consumo de recursos y otras operaciones.                            RNF-02 Tiempo de respuesta                                                                                                                       El sistema debe de tener un buen rendimiento en cuanto tiempo de respuesta, debe de responder en por lo menos 3 segundos.                       RNF-04 Robustez                                                                                                                                  El sistema debe de tener la capacidad para recuperarse, restablecer el nivel de rendimiento y recuperar los datos afectados durante un fallo. |
 | Soporte| El sistema debe de correr sobre cualquier navegador usando el protocolo www y http en su versión mas actual. El sistema debe de implementar plugin que permitan su compatibilidad con navegadores|
 | Costos| El sistema no debe de sobrepasar el presupuesto establecido en el costo del producto, en caso de contratiempos o eventos no presupuestados (como la caída del peso nacional) se debe de consultar con el cliente sobre la posible eliminación de servicios que causes un costo mayor o sobre la ampliación del presupuesto|
 
@@ -94,7 +92,7 @@ El sistema debe estar desarrollado con angular 10.1.4 y laravel 8.7.0​ 30 o ve
 ![Diagrama de estados](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/WhatsApp%20Image%202021-04-20%20at%207.25.29%20PM.jpeg)
 
 ## Administrador
-
+![Diagrama de estados Admi](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Domain%20Model3.bmp)
 ***
 
 # DIAGRAMA DE DESPLIEGUE
@@ -102,6 +100,7 @@ El sistema debe estar desarrollado con angular 10.1.4 y laravel 8.7.0​ 30 o ve
 ***
 
 # VISTA MODELO-CONTROLADOR
+![Diagama vista-controlador](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Modelo-Vista-Controlador-MVC-e1563542027578.png)
 El **modelo Vista controlador** o **MVC** es una propuesta de arquitectura del software utilizada para separar el código por sus distintas responsabilidades, manteniendo distintas capas que se encargan de hacer una tarea muy concreta, lo que ofrece beneficios diversos.
  se usa inicialmente en sistemas donde se requiere el uso de interfaces de usuario, aunque ya en practica se puede utilizar el mismo patrón de arquitectura para distintos tipos de aplicaciones. Surge de la necesidad de crear software más robusto con un ciclo de vida más adecuado, donde se potencie la facilidad de mantenimiento, reutilización del código y la separación de conceptos.
 
@@ -113,18 +112,45 @@ Las vistas, como su nombre nos hace entender, contienen el código de nuestra ap
 Contiene el código necesario para responder a las acciones que se solicitan en la aplicación, como visualizar un elemento, realizar una compra, una búsqueda de información, etc.
 ### Controladores
 Aunque en realidad es una capa que sirve de enlace entre las vistas y los modelos, respondiendo a los mecanismos que puedan requerirse para implementar las necesidades de nuestra aplicación. Sin embargo, su responsabilidad no es manipular directamente datos, ni mostrar ningún tipo de salida, sino servir de enlace entre los modelos y las vistas para implementar las diversas necesidades del desarrollo.
+### Funcionamiento
+Los controladores, con su lógica de negocio, hacen de puente entre los modelos y las vistas. Pero además en algunos casos los modelos pueden enviar datos a las vistas. A continuación describiremos el funcionamiento de MVC a a través de un sencillo ejemplo:
+1. El usuario realiza una petición. En nuestro caso desea modificar el nombre de una tabla.
+1. El controlador recibe dicha petición (de la interfaz gráfica) y procede a ejecutar la acción pertinente enviando los datos al Modelo.
+1. El Modelo realiza las modificaciones con la base de datos (mysql, postgresql, sqlite).
+1. Luego, devuelve al controlador los cambios solicitados.
+1. Cuando el Controlador recibe todos los datos del cambio, envía una respuesta a la Vista.
+1. La Vista aplica la modificación en la interfaz del navegador mostrando al usuario.
+![Vista](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/111115_0034_ModeloVista1.png)
+### Ventajas de MVC
+Implementar dicho patrón en nuestros proyectos puede beneficiarnos en lo siguientes puntos:
+Organización modular. Podrás dividir la lógica del programa haciendo la aplicación más escalable.
+Puedes hacer abstracción de datos para facilitar la realización de consultas a la base de datos. Esto se da en el caso de los framework como Ruby on Rails, ASP NET, etc.
+Código más organizado y legible. Siendo ideal si trabajas en equipo o para continuar el trabajo de otro programador.
+Este patrón se implementa hace muchos años y lo utilizan grandes empresas debido a su correcto diseño y extensibilidad.
 
 ***
 
 # RESULTADO
-
+Como resultado pudimos lograr una interfaz sencilla, elegante, funcional y agradable a la vista del usuario (sin exagerar en los tonos utilizados), con el correcto equilibrio entre la información y los espacios en blanco utilizados (esto para no dañar la vista del lector); Gracias a la investigación previa sobre los diseños UI/UX mas aceptados por los usuarios y las tendencias de hoy en día, así como con la ayuda y opinión del cliente (el cual siempre estuvo dispuesto a participar) se logro establecer una paleta de colores que van acordes con el logotipo de la institución así como el uso de una tipografía adecuada que no dañe el aspecto de la interfaz grafica. En cuanto a la estructura de la misma se tuvo que hacer uno de los diagramas presentados en esta documentación de arquitectura para no perder el objetivo y la funcionalidad de la misma.
 ***
 
 # CONCLUSION
+La documentación de arquitectura de software es documento de suma importancia, ya que básicamente representa el esqueleto y es la base para el  correcto desarrollo de un sistema. Como nos pudimos dar cuenta, el objetivo principal de esta es crear una guía fácilmente entendible que sirva como referencia o punto de apoyo para los nuevos desarrolladores del equipo, además, esta nos ayuda a crear una estructura adecuada para que la aplicación o sistema sea fácilmente escalable, modificable y funcional, permitiendo así, hacer cambios en el sistema de manera rápida y sencilla. Otro punto importante a destacar, es que es sumamente necesario la utilización del documento de especificación de requisitos (DRA), ya que a través de ella podremos obtener los requisitos funcionales y no funcionales recabados previamente con el cliente; requisitos de información que son sumamente necesarios para definir el alcance de la arquitectura y sus objetivos, así como es sumamente necesario para la construcción de los diagramas de estado y de despliegues, de esta manera obtendremos como resultado un prototipo funcional y acorde a lo solicitado por el cliente. Cabe destacar que la documentación de arquitectura de software es un documento que esta en constante actualización(es decir, es altamente modificable) debido a cambios técnicos que van surgiendo durante el desarrollo del sistema, es por ello que siempre al realizar o crear este tipo de documentos o incluso al realizarle alguna modificación se tiene que consultar previamente con el equipo de desarrollo y documentar los cambios hechos en la misma, de esta manera se mantiene organizada toda la documentación para proveer y servir como una fuente de referencia para los analistas, diseñadores y programadores.
 
 ***
 
 # BILBIOGRAFIAS
+1. Fernando Barraza A. (2021). _Modelado y Diseño de Arquitectura de Software_. Cali, Colombia: Pontificia Universidad Javeriana de Cali. 
+Recuperado de: http://cic.javerianacali.edu.co/wiki/lib/exe/fetch.php?media=materias:s2_conceptosdemodelado.pdf
+1. Hanan Rodríguez (2014). _Documento de arquitectura de software_. Quito, Ecuador: Repositorio CEDIA.
+Recuperado de: http://repositorio.cedia.org.ec/bitstream/123456789/952/1/Documento%20de%20Arquitectura%20CAD-CAM.pdf
+1. Hugo F. Sarasty E.(2015). _Documentacion y análisis de los principales frameworks de arquitectura de software en aplicaciones empresariales (pp.28-30)_. Argentina, buenos aires: Universidad nacional de la plata. recuperado de: http://sedici.unlp.edu.ar/bitstream/handle/10915/52183/Documento_completo..pdf?sequence=3&isAllowed=y#:~:text=La%20arquitectura%20del%20software%20Se,dentro%20de%20un%20sistema%20inform%C3%A1tico.
+1. Uriel Hernández (2015).MVC (Model, View, Controller). Ciudad de México, México: Código Facilito. Recuperado de:
+https://codigofacilito.com/articulos/mvc-model-view-controller-explicado
+1. Miguel A. Álvarez (2020). Qué es MVC. Valencia, España: Desarrolloweb. recuperado de: https://desarrolloweb.com/articulos/que-es-mvc.html
+
+
+
 
 
 
