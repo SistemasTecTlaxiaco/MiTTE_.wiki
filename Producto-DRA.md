@@ -1,7 +1,52 @@
-# INDICE 
+INDICE
+ 
+1. INTRODUCCIÓN
+1. PARTICIPANTES DEL PROYECTO
+1. ALCANCE DE LA ARQUITECTURA
+1. OBJETIVOS DE LA ARQUITECTURA
+1. RESTRICCIONES DE LA ARQUITCTURA
+1. INTERFAZ GRAFICA (Mockups en adobe XD)
+1. COLORES
+1. VISTA DE INICIO DE SESION
+1. VISTA DE PAGINA DE INICIO
+1. VISTA GENERAL DEL PRODUCTO
+1. DIAGRAMAS DE CLASES
+1. DIAGRAMAS DE SECUENCIAS
+1. VISTA DE DATOS
+1. DIAGRAMA DE COMPONENTES 
+1. DIAGRAMA DE ESTADOS
+  * Usuario
+  * Administrador
+1. DIAGRAMA DE DESPLIEGUE
+1. VISTA MODELO-CONTROLADOR
+   * Modelos
+   * vistas
+   * Funcionamiento
+   * Ventajas de MVC
+1. RESULTADO
+1. CONCLUSION
+1. BILBIOGRAFIAS
 
 ***
 # LISTA DE FIGURAS
+* Ilustración 1 colores
+* Ilustración 2 pagina de inicio de sesión 
+* Ilustración 3 pagina de inicio
+* Ilustración 4 Formulario para recuperar contraseña
+* Ilustración 5 Formulario para registrarse
+* Ilustración 6 pagina de introducción 
+* Ilustración 7 barra de tareas
+* Ilustración 8 pagina principal de archivos
+* Ilustración 9 pagina de archivos
+* Ilustración 10 pagina de cursos
+* Ilustración 11 historial de archivos
+* Ilustración 12 Notificaciones
+* Ilustración 13 menú desplegable
+* Ilustración 14 configuración de cuenta
+* Ilustración 15 edición de fotografía de perfil
+* Ilustración 16 actualización de información personal
+* Ilustración 19 Pagina de archivos de postgrado 
+
 ***
 
 # INTRODUCCION
@@ -57,9 +102,8 @@ Las restricciones de arquitectura son aquellas limitaciones derivadas de las tec
 | Negocio | Es importante mantener una constante comunicación tanto con el cliente como con el equipo de desarrolla para ser rentable el sistema a corto y a largo plazo, y así mantener un impacto positivo al sector que esta dirigido (en este caso a instituciones), en este caso, El sistema debe de emplearse como un complemento al Aula Virtual del Instituto Tecnológico de Tlaxiaco, ya que se pretende que esta funja como una herramienta de apoyo docente y como un espacio educativo para la consulta de información a través de proyectos educativos.|
 | Desarrollo |El sistema debe ser desarrollado en PHP, JavaScript y MySQL por motivos de compatibilidad del servidor y navegador web con los lenguajes ya mencionados. De igual manera, se debe de utilizar Framework y bibliotecas compatibles con las tecnologías de desarrollo para la correcta optimización y estructuración de la plataforma web|
 | Tiempo | El sistema debe de cumplir con el plazo establecido y acordado con el cliente, la primera versión debe terminada en los próximos 2 meses|
-| Consideraciones de diseño | RNF-08 Usabilidad  El sistema debe de ser amable con el usuario y fácil de usar, esta debe ser diseñada de una practica para que el usuario comprenda de manera inmediata la funcionalidad del sistema.\\ EL sistema debe de considerar una arquitectura vista controlador con una arquitectura lógica de dos capas.\ El sistema debe ser simple, minimalista, funcional y elegante, sin utilizar colores sofocantes que dañen la vista del usuario.\ El sistema debe estar desarrollado con angular 10.1.4 y laravel 8.7.0​ 30 o versiones mas recientes|
-| Rendimiento| RNF-01 Eficiencia\ el sistema debe ser eficiente con un alto desempeño en cuanto rendimiento, consumo de recursos y otras operaciones.\ RNF-02 Tiempo de respuesta\ El sistema debe de tener un buen rendimiento en cuanto tiempo de respuesta, debe de responder en por lo menos 3 segundos.                       RNF-04 Robustez                                                                              
-El sistema debe de tener la capacidad para recuperarse, restablecer el nivel de rendimiento y recuperar los datos afectados durante un fallo. |
+| Consideraciones de diseño | RNF-08 Usabilidad:  El sistema debe de ser amable con el usuario y fácil de usar, esta debe ser diseñada de una practica para que el usuario comprenda de manera inmediata la funcionalidad del sistema.  EL sistema debe de considerar una arquitectura vista controlador con una arquitectura lógica de dos capas.  El sistema debe ser simple, minimalista, funcional y elegante, sin utilizar colores sofocantes que dañen la vista del usuario.   El sistema debe estar desarrollado con angular 10.1.4 y laravel 8.7.0​ 30 o versiones mas recientes|
+| Rendimiento| RNF-01 Eficiencia   el sistema debe ser eficiente con un alto desempeño en cuanto rendimiento, consumo de recursos y otras operaciones.        RNF-02 Tiempo de respuesta:   El sistema debe de tener un buen rendimiento en cuanto tiempo de respuesta, debe de responder en por lo menos 3 segundos.   RNF-04 Robustez:  El sistema debe de tener la capacidad para recuperarse, restablecer el nivel de rendimiento y recuperar los datos afectados durante un fallo. |
 | Soporte| El sistema debe de correr sobre cualquier navegador usando el protocolo www y http en su versión mas actual. El sistema debe de implementar plugin que permitan su compatibilidad con navegadores|
 | Costos| El sistema no debe de sobrepasar el presupuesto establecido en el costo del producto, en caso de contratiempos o eventos no presupuestados (como la caída del peso nacional) se debe de consultar con el cliente sobre la posible eliminación de servicios que causes un costo mayor o sobre la ampliación del presupuesto|
 
@@ -120,8 +164,8 @@ A continuación, mostraremos cada uno de los componentes que conforman la plataf
 # DIAGRAMAS DE SECUENCIAS
 ![Diagrama de secuencia](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/WhatsApp%20Image%202021-03-08%20at%2011.19.05%20AM.jpeg)
 ***
-# VISTA DE DATOS
-
+# VISTA DE DATOS (Diagrama relacional)
+![Diagrama relacional](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/WhatsApp%20Image%202021-04-21%20at%2011.39.48%20AM%20(1).jpeg)
 ***
 # DIAGRAMA DE COMPONENTES 
 ![Diagrama de componentes](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/WhatsApp%20Image%202021-04-20%20at%207.21.19%20PM%20(1).jpeg)
@@ -174,6 +218,9 @@ Este patrón se implementa hace muchos años y lo utilizan grandes empresas debi
 ***
 
 # RESULTADO
+
+![Vista de datos](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/WhatsApp%20Image%202021-04-21%20at%2011.48.35%20AM.jpeg)
+
 Como resultado pudimos lograr una interfaz sencilla, elegante, funcional y agradable a la vista del usuario (sin exagerar en los tonos utilizados), con el correcto equilibrio entre la información y los espacios en blanco utilizados (esto para no dañar la vista del lector); Gracias a la investigación previa sobre los diseños UI/UX mas aceptados por los usuarios y las tendencias de hoy en día, así como con la ayuda y opinión del cliente (el cual siempre estuvo dispuesto a participar) se logro establecer una paleta de colores que van acordes con el logotipo de la institución así como el uso de una tipografía adecuada que no dañe el aspecto de la interfaz grafica. En cuanto a la estructura de la misma se tuvo que hacer uno de los diagramas presentados en esta documentación de arquitectura para no perder el objetivo y la funcionalidad de la misma.
 ***
 
