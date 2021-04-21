@@ -101,6 +101,7 @@ El sistema debe estar desarrollado con angular 10.1.4 y laravel 8.7.0​ 30 o ve
 
 # VISTA MODELO-CONTROLADOR
 ![Diagama vista-controlador](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Modelo-Vista-Controlador-MVC-e1563542027578.png)
+
 El **modelo Vista controlador** o **MVC** es una propuesta de arquitectura del software utilizada para separar el código por sus distintas responsabilidades, manteniendo distintas capas que se encargan de hacer una tarea muy concreta, lo que ofrece beneficios diversos.
  se usa inicialmente en sistemas donde se requiere el uso de interfaces de usuario, aunque ya en practica se puede utilizar el mismo patrón de arquitectura para distintos tipos de aplicaciones. Surge de la necesidad de crear software más robusto con un ciclo de vida más adecuado, donde se potencie la facilidad de mantenimiento, reutilización del código y la separación de conceptos.
 
@@ -113,6 +114,9 @@ Contiene el código necesario para responder a las acciones que se solicitan en 
 ### Controladores
 Aunque en realidad es una capa que sirve de enlace entre las vistas y los modelos, respondiendo a los mecanismos que puedan requerirse para implementar las necesidades de nuestra aplicación. Sin embargo, su responsabilidad no es manipular directamente datos, ni mostrar ningún tipo de salida, sino servir de enlace entre los modelos y las vistas para implementar las diversas necesidades del desarrollo.
 ### Funcionamiento
+
+![Vista](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/111115_0034_ModeloVista1.png)
+
 Los controladores, con su lógica de negocio, hacen de puente entre los modelos y las vistas. Pero además en algunos casos los modelos pueden enviar datos a las vistas. A continuación describiremos el funcionamiento de MVC a a través de un sencillo ejemplo:
 1. El usuario realiza una petición. En nuestro caso desea modificar el nombre de una tabla.
 1. El controlador recibe dicha petición (de la interfaz gráfica) y procede a ejecutar la acción pertinente enviando los datos al Modelo.
@@ -120,7 +124,6 @@ Los controladores, con su lógica de negocio, hacen de puente entre los modelos 
 1. Luego, devuelve al controlador los cambios solicitados.
 1. Cuando el Controlador recibe todos los datos del cambio, envía una respuesta a la Vista.
 1. La Vista aplica la modificación en la interfaz del navegador mostrando al usuario.
-![Vista](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/111115_0034_ModeloVista1.png)
 ### Ventajas de MVC
 Implementar dicho patrón en nuestros proyectos puede beneficiarnos en lo siguientes puntos:
 Organización modular. Podrás dividir la lógica del programa haciendo la aplicación más escalable.
