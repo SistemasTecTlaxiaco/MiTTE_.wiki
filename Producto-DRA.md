@@ -15,8 +15,8 @@ INDICE
 1. VISTA DE DATOS
 1. DIAGRAMA DE COMPONENTES 
 1. DIAGRAMA DE ESTADOS
-  * Usuario
-  * Administrador
+   * Usuario
+   * Administrador
 1. DIAGRAMA DE DESPLIEGUE
 1. VISTA MODELO-CONTROLADOR
    * Modelos
