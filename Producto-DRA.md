@@ -57,12 +57,11 @@ Las restricciones de arquitectura son aquellas limitaciones derivadas de las tec
 | Negocio | Es importante mantener una constante comunicación tanto con el cliente como con el equipo de desarrolla para ser rentable el sistema a corto y a largo plazo, y así mantener un impacto positivo al sector que esta dirigido (en este caso a instituciones), en este caso, El sistema debe de emplearse como un complemento al Aula Virtual del Instituto Tecnológico de Tlaxiaco, ya que se pretende que esta funja como una herramienta de apoyo docente y como un espacio educativo para la consulta de información a través de proyectos educativos.|
 | Desarrollo |El sistema debe ser desarrollado en PHP, JavaScript y MySQL por motivos de compatibilidad del servidor y navegador web con los lenguajes ya mencionados. De igual manera, se debe de utilizar Framework y bibliotecas compatibles con las tecnologías de desarrollo para la correcta optimización y estructuración de la plataforma web|
 | Tiempo | El sistema debe de cumplir con el plazo establecido y acordado con el cliente, la primera versión debe terminada en los próximos 2 meses|
-| Consideraciones de diseño | 
-1. RNF-08 Usabilidad 
+| Consideraciones de diseño | RNF-08 Usabilidad 
 El sistema debe de ser amable con el usuario y fácil de usar, esta debe ser diseñada de una practica para que el usuario comprenda de manera inmediata la funcionalidad del sistema.
-2. EL sistema debe de considerar una arquitectura vista-controlador con una arquitectura lógica de dos capas.
-3. El sistema debe ser simple, minimalista, funcional y elegante, sin utilizar colores sofocantes que dañen la vista del usuario.
-4. El sistema debe estar desarrollado con angular 10.1.4 y laravel 8.7.0​ 30 o versiones mas recientes|
+EL sistema debe de considerar una arquitectura vista-controlador con una arquitectura lógica de dos capas.
+El sistema debe ser simple, minimalista, funcional y elegante, sin utilizar colores sofocantes que dañen la vista del usuario.
+El sistema debe estar desarrollado con angular 10.1.4 y laravel 8.7.0​ 30 o versiones mas recientes|
 | Rendimiento| 
 RNF-01 Eficiencia
 El sistema debe ser eficiente con un alto desempeño en cuanto rendimiento, consumo de recursos y otras operaciones. 
@@ -94,14 +93,14 @@ El sistema debe de implementar plugin que permitan su compatibilidad con navegad
 
 ***
 # DIAGRAMA DE COMPONENTES 
-## Usuario
 ![Diagrama de componentes](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/WhatsApp%20Image%202021-04-20%20at%207.21.19%20PM%20(1).jpeg)
-## Administrador
 
 ***
-
 # DIAGRAMA DE ESTADOS
+## Usuario
 ![Diagrama de estados](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/WhatsApp%20Image%202021-04-20%20at%207.25.29%20PM.jpeg)
+
+## Administrador
 
 ***
 
