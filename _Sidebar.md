@@ -17,3 +17,4 @@
 ## [DIAGRAMA DE CLASES](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/DIAGRAMAS-DE-CLASES)
 ## [DIAGRAMA DE SECUENCIAS](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/DIAGRAMA-DE-SECUENCIAS)
 ## [MATRIZ DE TRAZABILIDAD](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/MATRIZ-DE-TRAZABILIDAD)
+## [DOCUMENTO DE ARQUITECTURA (DRA)](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/Producto-DRA)
