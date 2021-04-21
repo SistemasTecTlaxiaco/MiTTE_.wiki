@@ -62,15 +62,8 @@ El sistema debe de ser amable con el usuario y fácil de usar, esta debe ser dis
 EL sistema debe de considerar una arquitectura vista-controlador con una arquitectura lógica de dos capas.
 El sistema debe ser simple, minimalista, funcional y elegante, sin utilizar colores sofocantes que dañen la vista del usuario.
 El sistema debe estar desarrollado con angular 10.1.4 y laravel 8.7.0​ 30 o versiones mas recientes|
-| Rendimiento| 
-RNF-01 Eficiencia
-El sistema debe ser eficiente con un alto desempeño en cuanto rendimiento, consumo de recursos y otras operaciones. 
-RNF-02 Tiempo de respuesta
-El sistema debe de tener un buen rendimiento en cuanto tiempo de respuesta, debe de responder en por lo menos 3 segundos
-RNF-04 Robustez
-El sistema debe de tener la capacidad para recuperarse, restablecer el nivel de rendimiento y recuperar los datos afectados durante un fallo. |
-| Soporte| El sistema debe de correr sobre cualquier navegador usando el protocolo www y http en su versión mas actual
-El sistema debe de implementar plugin que permitan su compatibilidad con navegadores|
+| Rendimiento| RNF-01 Eficiencia: el sistema debe ser eficiente con un alto desempeño en cuanto rendimiento, consumo de recursos y otras operaciones. RNF-02 Tiempo de respuesta: El sistema debe de tener un buen rendimiento en cuanto tiempo de respuesta, debe de responder en por lo menos 3 segundos. RNF-04 Robustez: El sistema debe de tener la capacidad para recuperarse, restablecer el nivel de rendimiento y recuperar los datos afectados durante un fallo. |
+| Soporte| El sistema debe de correr sobre cualquier navegador usando el protocolo www y http en su versión mas actual. El sistema debe de implementar plugin que permitan su compatibilidad con navegadores|
 | Costos| El sistema no debe de sobrepasar el presupuesto establecido en el costo del producto, en caso de contratiempos o eventos no presupuestados (como la caída del peso nacional) se debe de consultar con el cliente sobre la posible eliminación de servicios que causes un costo mayor o sobre la ampliación del presupuesto|
 
 ***
@@ -109,6 +102,17 @@ El sistema debe de implementar plugin que permitan su compatibilidad con navegad
 ***
 
 # VISTA MODELO-CONTROLADOR
+El **modelo Vista controlador** o **MVC** es una propuesta de arquitectura del software utilizada para separar el código por sus distintas responsabilidades, manteniendo distintas capas que se encargan de hacer una tarea muy concreta, lo que ofrece beneficios diversos.
+ se usa inicialmente en sistemas donde se requiere el uso de interfaces de usuario, aunque ya en practica se puede utilizar el mismo patrón de arquitectura para distintos tipos de aplicaciones. Surge de la necesidad de crear software más robusto con un ciclo de vida más adecuado, donde se potencie la facilidad de mantenimiento, reutilización del código y la separación de conceptos.
+
+Su fundamento es la separación del código en tres capas diferentes, acotadas por su responsabilidad, en lo que se llaman **Modelos**, **Vistas** y **Controladores**.
+### Modelos
+Es la capa donde se trabaja con los datos, por tanto contendrá mecanismos para acceder a la información y también para actualizar su estado. Los datos los tendremos habitualmente en una base de datos, por lo que en los modelos tendremos todas las funciones que accederán a las tablas y harán los correspondientes selects, updates, inserts, etc.
+### vistas
+Las vistas, como su nombre nos hace entender, contienen el código de nuestra aplicación que va a producir la visualización de las interfaces de usuario, o sea, el código que nos permitirá renderizar los estados de nuestra aplicación en HTML. En las vistas nada más tenemos los códigos HTML y PHP que nos permite mostrar la salida.
+Contiene el código necesario para responder a las acciones que se solicitan en la aplicación, como visualizar un elemento, realizar una compra, una búsqueda de información, etc.
+### Controladores
+Aunque en realidad es una capa que sirve de enlace entre las vistas y los modelos, respondiendo a los mecanismos que puedan requerirse para implementar las necesidades de nuestra aplicación. Sin embargo, su responsabilidad no es manipular directamente datos, ni mostrar ningún tipo de salida, sino servir de enlace entre los modelos y las vistas para implementar las diversas necesidades del desarrollo.
 
 ***
 
