@@ -24,7 +24,7 @@ Aprender a utilizar diversas técnicas empleadas para el calculo de la complejid
 ***
 ## PROCEDIMIENTO
 Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login.
-1.- De acuerdo al login implementado en nuestro proyecto se definió el siguiente grafo.
+1. De acuerdo al login implementado en nuestro proyecto se definió el siguiente grafo.
 
 Ilustración 1 Diseño del grafo del Login.
 
