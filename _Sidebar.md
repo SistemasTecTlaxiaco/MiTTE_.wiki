@@ -18,3 +18,4 @@
 ## [DIAGRAMA DE SECUENCIAS](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/DIAGRAMA-DE-SECUENCIAS)
 ## [MATRIZ DE TRAZABILIDAD](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/MATRIZ-DE-TRAZABILIDAD)
 ## [DOCUMENTO DE ARQUITECTURA (DRA)](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/Producto-DRA)
+## [Casos de Prueba (Test Case)](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/Casos-de-Prueba-(Test-Case))
