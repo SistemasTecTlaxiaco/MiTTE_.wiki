@@ -14,10 +14,10 @@ Aprender a utilizar diversas técnicas empleadas para el calculo de la complejid
 
 ***
 ## MATETRIALES 
-Internet* 
-Computadora* 
-Página de TestRail * 
-Github* 
+* Internet
+* Computadora
+* Página de TestRail
+* Github
 
 
 
