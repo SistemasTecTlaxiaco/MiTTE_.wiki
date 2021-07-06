@@ -9,12 +9,35 @@ Aprender a utilizar las distintas técnicas empleadas para el calculo de la comp
 
 ***
 ## DESCRIPCIION DE LA PRÁCTICA 
+Aprender a utilizar diversas técnicas empleadas para el calculo de la complejidad ciclomatica de un algoritmo y con ello determinar la cantidad de casos de prueba.
+
 
 ***
 ## MATETRIALES 
+	Internet
+	Computadora
+	Página de TestRail 
+	Github
+
+
 
 ***
 ## PROCEDIMIENTO
+Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login.
+1.- De acuerdo al login implementado en nuestro proyecto se definió el siguiente grafo.
+
+
+
+
+
+
+
+
+
+
+
+
+Ilustración 1 Diseño del grafo del Login.
 
 ***
 ## DISEÑO DEL GRAFO DEL LOGIN
