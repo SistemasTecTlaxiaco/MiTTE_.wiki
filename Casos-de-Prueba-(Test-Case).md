@@ -26,7 +26,12 @@ Aprender a utilizar diversas técnicas empleadas para el calculo de la complejid
 Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login.
 1. De acuerdo al login implementado en nuestro proyecto se definió el siguiente grafo.
 
-Ilustración 1 Diseño del grafo del Login.
+Utilizar las fórmulas matemáticas para determinar la complejidad ciclomática y determinar cuántos casos de prueba se debe hacer al login.
+2. Fórmula clásica para el cálculo de la complejidad ciclomática
+* V(G)=a-n+2
+* VG=complejidad ciclomática           * A=22
+* A=Arco entre los nodos               * N=17
+* N=Número de nodos. 
 
 ***
 ## DISEÑO DEL GRAFO DEL LOGIN
