@@ -126,33 +126,67 @@ Se debe se correr el Test Case si hubiese algún error se captura una incidencia
 
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen21.PNG)
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura1.PNG)
+23. Damos clic en pasar y siguiente para poder iniciar el test para poder hacer la prueba en la página web
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura2.PNG)
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura3.PNG)
+24. Vamos a rellenar el formulario de registro con nuestros datos para nuestro proyecto.
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura4.PNG)
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura5.PNG)
+25. Como podemos ver,  si ingresamos un correo electrónico ya registrado nos marcara un error de correo electrónico, con lo cual podemos ver que el sistema de validación está funcionando. 
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura6.PNG)
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura7.PNG)
+26. Agregando un correo electrónico no registrado, lo cual quiere decir que ya se ha validado.
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura8.PNG)
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura9.PNG)
+27. Podremos ver los usuarios registrados en la base de datos así como su información.
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura10.PNG)
+
+28. Vamos que la prueba duro 50 segundos menos de lo esperado, ya que lo esperado era 6 minutos.
+
+
+29. Como podemos ver ya se registró los comentarios así como la versión de la prueba y vemos que se le puso la etiqueta de aprobado.
+
+
+30. Para esta parte nos dirigimos al recuadro remarcado donde insertaremos la o las condiciones previas, de igual manera los pasos necesarios y por ultimo insertaremos el resultado esperado después de ejecutar el caso de prueba.
+
+
+
+31. Pasamos a la página web y tratamos que un campo en este caso sea de nombre, pondremos caracteres diferentes, nos mandara un mensaje de error.
+
+
+
+32. Vemos que al darle en aceptar en el mensaje de error nos marcara en rojo el nombre que pusimos, el error que tiene recarga la página lo cual no debería de hacer,  no debe recargar hasta que el usuario le dé en el botón de registrar.
+
+
+
+33. Detenemos la prueba, el estado marcara a fallido y agregamos el comentario de que al momento de registrar los datos y hacer la validación se validó correctamente solamente que se recargo cuando no debería de hacerlo, registramos el comentario y la versión así como la etiqueta la cual será la BG1.
+
+
+34. Vemos que se registró que tenemos un Error.
+
+
+35. Abrimos una tarea y se la asignamos a dos personas las cuales se encargaran de corregir el error y la agregamos dentro del lienzo en progreso para corregirla.
+
+
+36. Registramos los casos que nos hacen falta las cuáles serán las de “logueo” y  “recuperación de contraseñas”  y hacemos nuevamente la prueba.
+
+
+37. Para logueo se puede acceder correctamente
+
+
+38. En estado le ponemos que fue aprobado.
+
+
+39. De igual manera hacemos la prueba para que todos los casos sean aprobados.
+
 
 Resultado.
 
-24. Como podemos ver, nos marca un 100% de casos aprobados.
+40. Como podemos ver, nos marca un 100% de casos aprobados.
 
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/6bc5476a4a3cbdd09ef98d854b79258d4ad9a379/Wiki-imagenes/Imagen24.PNG)
 
-25. Como podemos ver de la prueba que hicimos no tenemos defectos y la prueba salió correctamente.
+41. Como podemos ver de la prueba que hicimos no tenemos defectos y la prueba salió correctamente.
 
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/6bc5476a4a3cbdd09ef98d854b79258d4ad9a379/Wiki-imagenes/Imagen25.PNG)
 
