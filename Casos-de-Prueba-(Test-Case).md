@@ -25,7 +25,7 @@ Aprender a utilizar diversas técnicas empleadas para el calculo de la complejid
 ## PROCEDIMIENTO
 Diseñar el grafo de login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el login.
 1. De acuerdo al login implementado en nuestro proyecto se definió el siguiente grafo.
-
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/8aa9b2a1dcc7e730115acfbff5159295ea25b49b/Wiki-imagenes/Imagen%201.PNG)
 Utilizar las fórmulas matemáticas para determinar la complejidad ciclomática y determinar cuántos casos de prueba se debe hacer al login.
 2. Fórmula clásica para el cálculo de la complejidad ciclomática
 * V(G)=a-n+2
@@ -70,3 +70,4 @@ Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test Case)
 ***
 
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/8aa9b2a1dcc7e730115acfbff5159295ea25b49b/Wiki-imagenes/Imagen%201.PNG)
