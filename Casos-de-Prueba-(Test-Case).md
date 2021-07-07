@@ -126,7 +126,7 @@ Se debe se correr el Test Case si hubiese algún error se captura una incidencia
 
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen21.PNG)
 
-https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura1.PNG
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura1.PNG)
 
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura2.PNG)
 
@@ -145,6 +145,20 @@ https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e7928
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura9.PNG)
 
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura10.PNG)
+
+Resultado.
+
+24. Como podemos ver, nos marca un 100% de casos aprobados.
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/6bc5476a4a3cbdd09ef98d854b79258d4ad9a379/Wiki-imagenes/Imagen24.PNG)
+
+25. Como podemos ver de la prueba que hicimos no tenemos defectos y la prueba salió correctamente.
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/6bc5476a4a3cbdd09ef98d854b79258d4ad9a379/Wiki-imagenes/Imagen25.PNG)
+
+Conclusión
+
+En esta práctica se lleva a cabo lo visto en la información teórica se elaboró el grafo de nuestra página web así como la implementación de la fórmula :v(G)=1+nps que nos sirve para comprender la complejidad ciclomática (la cantidad de casos de prueba necesarios a realizar para verificar la calidad y funcionalidad de una página web), utilizamos TestRail  que es una herramienta que nos permite gestionar todo el proceso de prueba de nuestro proyecto, desde los detalles de los casos de prueba, los requisitos previos, los pasos a realizar y los resultados esperados.
 
 ***
 ## DISEÑO DEL GRAFO DEL LOGIN
