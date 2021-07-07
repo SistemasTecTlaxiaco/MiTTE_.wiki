@@ -107,6 +107,8 @@ Se debe se correr el Test Case si hubiese algún error se captura una incidencia
 ***
 ## DISEÑO DEL GRAFO DEL LOGIN
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/8aa9b2a1dcc7e730115acfbff5159295ea25b49b/Wiki-imagenes/Imagen%201.PNG)
+
 ***
 ## CALCULO DE LA COMPLEJIDAD CICLOMATICA DEL MODULO DE LOGUEO
 
@@ -115,4 +117,3 @@ Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test Case)
 ***
 
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/8aa9b2a1dcc7e730115acfbff5159295ea25b49b/Wiki-imagenes/Imagen%201.PNG)
