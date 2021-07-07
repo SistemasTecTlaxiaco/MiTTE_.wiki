@@ -27,6 +27,7 @@ Diseñar el grafo de login para calcular la complejidad por medio de la técnica
 1. De acuerdo al login implementado en nuestro proyecto se definió el siguiente grafo.
 
 Utilizar las fórmulas matemáticas para determinar la complejidad ciclomática y determinar cuántos casos de prueba se debe hacer al login.
+2. Fórmula clásica para el cálculo de la complejidad ciclomática
 * V(G)=a-n+2
 * VG=complejidad ciclomática           A=22
 * A=Arco entre los nodos               N=17
