@@ -38,7 +38,7 @@ Utilizar las fórmulas matemáticas para determinar la complejidad ciclomática 
 * V(G)=5+2
 * V(G)=7
 
-Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test Case) 
+Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test Case)
 3. Nos dirigimos a la página de TestRail y damos en opción Prueba TestRail.
 
 4. Ahora nos redirige a la siguiente ventana donde vamos a crear nuestra cuenta, rellenamos el formulario con los datos que pude, una vez echo eso TestRail nos permitirá crear una cuenta para prueba gratuita de 14 días ya que solo es una prueba.
