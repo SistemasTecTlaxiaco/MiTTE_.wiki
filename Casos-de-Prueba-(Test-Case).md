@@ -1,38 +1,39 @@
 
 ***
 ## ÍNDICE
-OBJETIVO........3
-MATERIAL........3
-Desarrollo:.....4
-Resultado......	18
-Conclusión......19
+* OBJETIVO........3
+* MATERIAL........3
+* Desarrollo:.....4
+* Resultado......	18
+* Conclusión......19
 
 
-TABLA DE ILUSTRACIONES. 
-Ilustración 1 Diseño del grafo del Login.	4
-Ilustración 2 Cuenta de Test rail .	6
-Ilustración 3 Creación de la cuenta de Test Rail.	6
-Ilustración 4 Conformación de cuenta.	7
-Ilustración 5 Confirmación de cuenta desde correo electrónico.	8
-Ilustración 6 Acuerdo de procesamiento de datos.	8
-Ilustración 7 Agregación de proyecto.	9
-Ilustración 8 Proyecto.	9
-Ilustración 9 Nombre del proyecto.	10
-Ilustración 10 Pestaña de Bienvenida.	10
-Ilustración 11 Proyecto creado.	11
-Ilustración 12 Agregación de sección.	11
-Ilustración 13 Registro de Usuario.	12
-Ilustración 14 Casos de prueba.	12
-Ilustración 15 Agregación de caso de prueba.	13
-Ilustración 16 Condiciones	13
-Ilustración 17 Componentes de caso de prueba	14
-Ilustración 18 Prueba de funcionamiento	14
-Ilustración 19 Prueba de funcionamiento	15
-Ilustración 20 Ejecución de pruebas y resultados	16
-Ilustración 21Pestaña de pruebas	16
-Ilustración 22 Pestaña de pruebas	17
-Ilustración 23 Porcentaje de pruebas realizadas	17
-Ilustración 24 grafica de prueba	18
+TABLA DE ILUSTRACIONES.
+ 
+* Ilustración 1 Diseño del grafo del Login.	4
+* Ilustración 2 Cuenta de Test rail .	6
+* Ilustración 3 Creación de la cuenta de Test Rail.	6
+* Ilustración 4 Conformación de cuenta.	7
+* Ilustración 5 Confirmación de cuenta desde correo electrónico.	8
+* Ilustración 6 Acuerdo de procesamiento de datos.	8
+* Ilustración 7 Agregación de proyecto.	9
+* Ilustración 8 Proyecto.	9
+* Ilustración 9 Nombre del proyecto.	10
+* Ilustración 10 Pestaña de Bienvenida.	10
+* Ilustración 11 Proyecto creado.	11
+* Ilustración 12 Agregación de sección.	11
+* Ilustración 13 Registro de Usuario.	12
+* Ilustración 14 Casos de prueba.	12
+* Ilustración 15 Agregación de caso de prueba.	13
+* Ilustración 16 Condiciones	13
+* Ilustración 17 Componentes de caso de prueba	14
+* Ilustración 18 Prueba de funcionamiento	14
+* Ilustración 19 Prueba de funcionamiento	15
+* Ilustración 20 Ejecución de pruebas y resultados	16
+* Ilustración 21Pestaña de pruebas	16
+* Ilustración 22 Pestaña de pruebas	17
+* Ilustración 23 Porcentaje de pruebas realizadas	17
+* Ilustración 24 grafica de prueba	18
 
 
 ***
