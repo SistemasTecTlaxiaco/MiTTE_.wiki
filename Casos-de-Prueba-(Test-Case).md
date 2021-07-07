@@ -168,6 +168,8 @@ En esta práctica se lleva a cabo lo visto en la información teórica se elabor
 ***
 ## CALCULO DE LA COMPLEJIDAD CICLOMATICA DEL MODULO DE LOGUEO
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/2ee48fe197d3e9f46522241cf45a2f3cc4200186/Wiki-imagenes/Formulas.PNG)
+
 ***
 Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test Case) 
 ***
