@@ -78,6 +78,32 @@ Redactar el Test Case en Test Rail.
 
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/b39d6703d013fe844734142520d16a5ec218cb9f/Wiki-imagenes/Imagen10.PNG)
 
+12. Nos mostrara un pequeño mensaje de que se ha creado el proyecto.
+
+13. Ahora vamos a dirigirnos a la pestaña de casos de prueba y le damos clic al botón de “Agregar sección”.
+
+14. Vamos a rellenar lo que nos pide para poder agregar nuestra sección y que llevara de nombre “Registro de Usuarios”.
+
+15. Vamos a agrega un caso de prueba como se muestra en la imagen y también nos daremos cuenta se agregó nuestra sección.
+
+16. Una vez  Agregados los casos de prueba, rellenamos el recuadro remarcado.
+
+Precondición, Paso 1, Pasó 2, Pasó 3 y Postcondición
+
+17. Vamos a agregar la o las condiciones previas, así como los pasos necesarios para ejecutar el caso de prueba.
+
+18. Nos mostrara los componentes de nuestro caso de prueba.
+
+19. Ahora vamos a agregar una prueba de funcionamiento.
+
+20. Rellenamos lo que nos pide para la  prueba de funcionamiento.
+
+Se debe se correr el Test Case si hubiese algún error se captura una incidencia en GitHub en el Tablero de Kanban y se debe asignar el bug a algún miembro del equipo y arreglarlo.
+
+21. En a la pestaña de “EJECUCIÓN DE PRUEBAS Y RESULTADOS”, donde encontraremos nuestro proyecto vamos a realizar el caso de prueba.
+
+22. En esta parte vamos a realizar las pruebas.
+
 ***
 ## DISEÑO DEL GRAFO DEL LOGIN
 
