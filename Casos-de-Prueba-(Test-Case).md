@@ -128,57 +128,71 @@ Se debe se correr el Test Case si hubiese algún error se captura una incidencia
 
 23. Damos clic en pasar y siguiente para poder iniciar el test para poder hacer la prueba en la página web
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/2385e196c25435f720c31eb5af52b2c7eb2ca488/Wiki-imagenes/Imagen22.PNG)
 
 24. Vamos a rellenar el formulario de registro con nuestros datos para nuestro proyecto.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/2385e196c25435f720c31eb5af52b2c7eb2ca488/Wiki-imagenes/Imagen23.PNG)
 
 25. Como podemos ver,  si ingresamos un correo electrónico ya registrado nos marcara un error de correo electrónico, con lo cual podemos ver que el sistema de validación está funcionando. 
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/2385e196c25435f720c31eb5af52b2c7eb2ca488/Wiki-imagenes/Imagen24.PNG)
 
 26. Agregando un correo electrónico no registrado, lo cual quiere decir que ya se ha validado.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/2385e196c25435f720c31eb5af52b2c7eb2ca488/Wiki-imagenes/Imagen25.PNG)
 
 27. Podremos ver los usuarios registrados en la base de datos así como su información.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/2385e196c25435f720c31eb5af52b2c7eb2ca488/Wiki-imagenes/Imagen26.PNG)
 
 28. Vamos que la prueba duro 50 segundos menos de lo esperado, ya que lo esperado era 6 minutos.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/31b01a2bfb26b46fd50be5b0c6182dd9b3957c7d/Wiki-imagenes/Imagen27.PNG)
 
 29. Como podemos ver ya se registró los comentarios así como la versión de la prueba y vemos que se le puso la etiqueta de aprobado.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/31b01a2bfb26b46fd50be5b0c6182dd9b3957c7d/Wiki-imagenes/Imagen28.PNG)
 
 30. Para esta parte nos dirigimos al recuadro remarcado donde insertaremos la o las condiciones previas, de igual manera los pasos necesarios y por ultimo insertaremos el resultado esperado después de ejecutar el caso de prueba.
 
-
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/31b01a2bfb26b46fd50be5b0c6182dd9b3957c7d/Wiki-imagenes/Imagen29.PNG)
 
 31. Pasamos a la página web y tratamos que un campo en este caso sea de nombre, pondremos caracteres diferentes, nos mandara un mensaje de error.
 
-
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/31b01a2bfb26b46fd50be5b0c6182dd9b3957c7d/Wiki-imagenes/Imagen30.PNG)
 
 32. Vemos que al darle en aceptar en el mensaje de error nos marcara en rojo el nombre que pusimos, el error que tiene recarga la página lo cual no debería de hacer,  no debe recargar hasta que el usuario le dé en el botón de registrar.
 
-
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/31b01a2bfb26b46fd50be5b0c6182dd9b3957c7d/Wiki-imagenes/Imagen31.PNG)
 
 33. Detenemos la prueba, el estado marcara a fallido y agregamos el comentario de que al momento de registrar los datos y hacer la validación se validó correctamente solamente que se recargo cuando no debería de hacerlo, registramos el comentario y la versión así como la etiqueta la cual será la BG1.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/31b01a2bfb26b46fd50be5b0c6182dd9b3957c7d/Wiki-imagenes/Imagen32.PNG)
 
 34. Vemos que se registró que tenemos un Error.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/31b01a2bfb26b46fd50be5b0c6182dd9b3957c7d/Wiki-imagenes/Imagen33.PNG)
 
 35. Abrimos una tarea y se la asignamos a dos personas las cuales se encargaran de corregir el error y la agregamos dentro del lienzo en progreso para corregirla.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/31b01a2bfb26b46fd50be5b0c6182dd9b3957c7d/Wiki-imagenes/Imagen34.PNG)
 
 36. Registramos los casos que nos hacen falta las cuáles serán las de “logueo” y  “recuperación de contraseñas”  y hacemos nuevamente la prueba.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/31b01a2bfb26b46fd50be5b0c6182dd9b3957c7d/Wiki-imagenes/Imagen35.PNG)
 
 37. Para logueo se puede acceder correctamente
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/31b01a2bfb26b46fd50be5b0c6182dd9b3957c7d/Wiki-imagenes/Imagen36.PNG)
 
 38. En estado le ponemos que fue aprobado.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/31b01a2bfb26b46fd50be5b0c6182dd9b3957c7d/Wiki-imagenes/Imagen37.PNG)
 
 39. De igual manera hacemos la prueba para que todos los casos sean aprobados.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/31b01a2bfb26b46fd50be5b0c6182dd9b3957c7d/Wiki-imagenes/Imagen38.PNG)
 
 Resultado.
 
