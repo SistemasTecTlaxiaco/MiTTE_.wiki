@@ -80,29 +80,71 @@ Redactar el Test Case en Test Rail.
 
 12. Nos mostrara un pequeño mensaje de que se ha creado el proyecto.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen11.PNG)
+
 13. Ahora vamos a dirigirnos a la pestaña de casos de prueba y le damos clic al botón de “Agregar sección”.
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen12.PNG)
 
 14. Vamos a rellenar lo que nos pide para poder agregar nuestra sección y que llevara de nombre “Registro de Usuarios”.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen13.PNG)
+
 15. Vamos a agrega un caso de prueba como se muestra en la imagen y también nos daremos cuenta se agregó nuestra sección.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen14.PNG)
+
 16. Una vez  Agregados los casos de prueba, rellenamos el recuadro remarcado.
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen15.PNG)
 
 Precondición, Paso 1, Pasó 2, Pasó 3 y Postcondición
 
 17. Vamos a agregar la o las condiciones previas, así como los pasos necesarios para ejecutar el caso de prueba.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen16.PNG)
+
 18. Nos mostrara los componentes de nuestro caso de prueba.
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen17.PNG)
 
 19. Ahora vamos a agregar una prueba de funcionamiento.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen18.PNG)
+
 20. Rellenamos lo que nos pide para la  prueba de funcionamiento.
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen19.PNG)
 
 Se debe se correr el Test Case si hubiese algún error se captura una incidencia en GitHub en el Tablero de Kanban y se debe asignar el bug a algún miembro del equipo y arreglarlo.
 
 21. En a la pestaña de “EJECUCIÓN DE PRUEBAS Y RESULTADOS”, donde encontraremos nuestro proyecto vamos a realizar el caso de prueba.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen20.PNG)
+
 22. En esta parte vamos a realizar las pruebas.
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Imagen21.PNG)
+
+https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura1.PNG
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura2.PNG)
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura3.PNG)
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura4.PNG)
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura5.PNG)
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura6.PNG)
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura7.PNG)
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura8.PNG)
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura9.PNG)
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/262afc90e77f9cbecf1e6279e792857b14c1a473/Wiki-imagenes/Captura10.PNG)
 
 ***
 ## DISEÑO DEL GRAFO DEL LOGIN
