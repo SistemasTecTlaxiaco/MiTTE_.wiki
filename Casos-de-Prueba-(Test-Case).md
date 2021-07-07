@@ -47,21 +47,38 @@ Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test Case)
 
 4. Ahora nos redirige a la siguiente ventana donde vamos a crear nuestra cuenta, rellenamos el formulario con los datos que pude, una vez echo eso TestRail nos permitirá crear una cuenta para prueba gratuita de 14 días ya que solo es una prueba.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/b39d6703d013fe844734142520d16a5ec218cb9f/Wiki-imagenes/Imagen3.PNG)
+
 5. Ya que hemos creado la cuenta, vamos a verificar nuestro correo electrónico donde podremos verificar que hemos creado la cuenta como medio de seguridad. 
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/b39d6703d013fe844734142520d16a5ec218cb9f/Wiki-imagenes/Imagen4.PNG)
 
 6. Damos clic en confirmar para que nuestra cuenta ya quede validada
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/b39d6703d013fe844734142520d16a5ec218cb9f/Wiki-imagenes/Imagen5.PNG)
+
 7. Vamos a ingresar nuestro nombre completo con la cual creamos la cuenta para después habilitar la casilla  y le damos a enviar.
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/b39d6703d013fe844734142520d16a5ec218cb9f/Wiki-imagenes/Imagen6.PNG)
 
 Redactar el Test Case en Test Rail.
 8. Ahora vamos a agregar nuestro proyecto con la cual vamos a trabajar. Para poder agregar un proyecto nos dará por defecto la opción de “Agregar Proyecto”.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/b39d6703d013fe844734142520d16a5ec218cb9f/Wiki-imagenes/Imagen7.PNG)
+
 9. Rellenamos lo que nos pide para agregar nuestro proyecto.
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/b39d6703d013fe844734142520d16a5ec218cb9f/Wiki-imagenes/Imagen8.PNG)
 
 10. Vamos a darle un nombre a nuestro proyecto, también una leve descripción y ya por último  creamos el proyecto.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/b39d6703d013fe844734142520d16a5ec218cb9f/Wiki-imagenes/Imagen9.PNG)
+
 11. Nos aparecerá una ventana de bienvenida así que solo la cerramos o le damos en próximo.
+
+https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/b39d6703d013fe844734142520d16a5ec218cb9f/Wiki-imagenes/Imagen10.PNG
+
+
 
 ***
 ## DISEÑO DEL GRAFO DEL LOGIN
