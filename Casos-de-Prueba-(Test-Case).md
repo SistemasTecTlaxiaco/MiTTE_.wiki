@@ -29,9 +29,35 @@ Diseñar el grafo de login para calcular la complejidad por medio de la técnica
 Utilizar las fórmulas matemáticas para determinar la complejidad ciclomática y determinar cuántos casos de prueba se debe hacer al login.
 2. Fórmula clásica para el cálculo de la complejidad ciclomática
 * V(G)=a-n+2
-* VG=complejidad ciclomática           * A=22
-* A=Arco entre los nodos               * N=17
+* VG=complejidad ciclomática           A=22
+* A=Arco entre los nodos               N=17
 * N=Número de nodos. 
+
+* V(G)=a-n+2
+* V(G)=22-17+2
+* V(G)=5+2
+* V(G)=7
+
+Dar de alta una cuenta de Test rail para capturar el Caso de Prueba (Test Case) 
+3. Nos dirigimos a la página de TestRail y damos en opción Prueba TestRail.
+
+4. Ahora nos redirige a la siguiente ventana donde vamos a crear nuestra cuenta, rellenamos el formulario con los datos que pude, una vez echo eso TestRail nos permitirá crear una cuenta para prueba gratuita de 14 días ya que solo es una prueba.
+
+5. Ya que hemos creado la cuenta, vamos a verificar nuestro correo electrónico donde podremos verificar que hemos creado la cuenta como medio de seguridad. 
+
+
+6. Damos clic en confirmar para que nuestra cuenta ya quede validada
+
+7. Vamos a ingresar nuestro nombre completo con la cual creamos la cuenta para después habilitar la casilla  y le damos a enviar.
+
+Redactar el Test Case en Test Rail.
+8. Ahora vamos a agregar nuestro proyecto con la cual vamos a trabajar. Para poder agregar un proyecto nos dará por defecto la opción de “Agregar Proyecto”.
+
+9. Rellenamos lo que nos pide para agregar nuestro proyecto.
+
+10. Vamos a darle un nombre a nuestro proyecto, también una leve descripción y ya por último  creamos el proyecto.
+
+11. Nos aparecerá una ventana de bienvenida así que solo la cerramos o le damos en próximo.
 
 ***
 ## DISEÑO DEL GRAFO DEL LOGIN
