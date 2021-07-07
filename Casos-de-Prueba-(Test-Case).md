@@ -76,9 +76,7 @@ Redactar el Test Case en Test Rail.
 
 11. Nos aparecerá una ventana de bienvenida así que solo la cerramos o le damos en próximo.
 
-https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/b39d6703d013fe844734142520d16a5ec218cb9f/Wiki-imagenes/Imagen10.PNG
-
-
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/b39d6703d013fe844734142520d16a5ec218cb9f/Wiki-imagenes/Imagen10.PNG)
 
 ***
 ## DISEÑO DEL GRAFO DEL LOGIN
