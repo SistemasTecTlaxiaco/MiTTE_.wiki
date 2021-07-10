@@ -55,3 +55,8 @@ _Ilustración 12. Prueba sprint 1. Registro de cuenta en Test Rail_
 ### Agregamos el primer caso de prueba
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail3.png)
 _Ilustración 13. Prueba sprint 1. Creamos el primer caso de prueba_
+
+### Prueba de Funcionamiento
+#### Realizamos la prueba del funcionamiento del Registro de Usuario
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail4.png)
+_Ilustración 13. Prueba sprint 1. Prueba Registro usuario_
