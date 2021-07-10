@@ -51,3 +51,7 @@ _Ilustración 11. Prueba sprint 1. Test Rail_
 ### Creación de cuenta en Test Rail
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail2.png)
 _Ilustración 12. Prueba sprint 1. Registro de cuenta en Test Rail_
+
+### Agregamos el primer caso de prueba
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail3.png)
+_Ilustración 13. Prueba sprint 1. Creamos el primer caso de prueba_
