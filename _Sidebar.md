@@ -19,3 +19,4 @@
 ## [MATRIZ DE TRAZABILIDAD](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/MATRIZ-DE-TRAZABILIDAD)
 ## [DOCUMENTO DE ARQUITECTURA (DRA)](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/Producto-DRA)
 ## [CASOS DE PRUEBA (TEST CASE)](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/Casos-de-Prueba-(Test-Case))
+## [SPRINT 1](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/SPRINT-1)
