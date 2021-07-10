@@ -94,5 +94,5 @@ _Ilustración 20. Prueba sprint 1. Prueba 2 Ha fallado_
 _Ilustración 20. Prueba sprint 1. Casos de Prueba
 
 #### Quedando el testeo con un 75% Aprobado y un 25% fallido
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail13.png)
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail16.png)
 _Ilustración 20. Prueba sprint 1. Resultado del Testeo
