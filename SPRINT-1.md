@@ -61,7 +61,7 @@ _Ilustración 13. Prueba sprint 1. Creamos el primer caso de prueba_
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail4.png)
 _Ilustración 14. Prueba sprint 1. Prueba Registro usuario 1_
 
-#### Para ello rellenamos los campos de Registro de Usuario
+#### Para ello rellenamos los campos del formulario Registro de Usuario
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail5.png)
 _Ilustración 15. Prueba sprint 1. Prueba Registro usuario 2_
 
@@ -69,3 +69,18 @@ _Ilustración 15. Prueba sprint 1. Prueba Registro usuario 2_
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail6.png)
 _Ilustración 16. Prueba sprint 1. Prueba Agregar resultado_
 
+#### Prueba 1 Aprobada
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail7.png)
+_Ilustración 17. Prueba sprint 1. Prueba 1 Aprobada_
+
+#### Realizamos la prueba del funcionamiento para Validar los Campos del Formulario
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail8.png)
+_Ilustración 18. Prueba sprint 1. Prueba Validación de Correcta de cada campo del formulario_
+
+#### Realizamos la prueba en el formulario
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail9.png)
+_Ilustración 18. Prueba sprint 1. Prueba Validar los Campos del Formulario_
+
+#### Agregamos el resultado, definiendo el estado de la prueba, agregándole un comentario
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail10.png)
+_Ilustración 16. Prueba sprint 1. Prueba Agregar resultado_
