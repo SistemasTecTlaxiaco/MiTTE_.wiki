@@ -20,3 +20,5 @@
 ## [DOCUMENTO DE ARQUITECTURA (DRA)](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/Producto-DRA)
 ## [CASOS DE PRUEBA (TEST CASE)](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/Casos-de-Prueba-(Test-Case))
 ## [SPRINT 1](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/SPRINT-1)
+## [SPRINT 2](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/SPRINT-2)
+[SPRINT 3](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/SPRINT-3)
