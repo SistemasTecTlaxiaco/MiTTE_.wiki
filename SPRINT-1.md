@@ -83,4 +83,8 @@ _Ilustración 18. Prueba sprint 1. Prueba Validar los Campos del Formulario_
 
 #### Agregamos el resultado, definiendo el estado de la prueba, agregándole un comentario
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail10.png)
-_Ilustración 16. Prueba sprint 1. Prueba Agregar resultado_
+_Ilustración 19. Prueba sprint 1. Prueba Agregar resultado_
+
+#### Prueba 2 Ha fallado
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail11.png)
+_Ilustración 20. Prueba sprint 1. Prueba 2 Ha fallado_
