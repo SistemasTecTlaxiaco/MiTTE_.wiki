@@ -69,7 +69,7 @@ _Ilustración 15. Prueba sprint 1. Prueba Registro usuario 2_
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail6.png)
 _Ilustración 16. Prueba sprint 1. Prueba Agregar resultado_
 
-#### Prueba 1 Aprobada
+### Prueba 1 Aprobada
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail7.png)
 _Ilustración 17. Prueba sprint 1. Prueba 1 Aprobada_
 
@@ -85,7 +85,7 @@ _Ilustración 19. Prueba sprint 1. Prueba Validar los Campos del Formulario_
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail10.png)
 _Ilustración 20. Prueba sprint 1. Prueba Agregar resultado_
 
-#### Prueba 2 Ha fallado
+### Prueba 2 Ha fallado
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail11.png)
 _Ilustración 21. Prueba sprint 1. Prueba 2 Ha fallado_
 
@@ -93,6 +93,6 @@ _Ilustración 21. Prueba sprint 1. Prueba 2 Ha fallado_
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail12.png)
 _Ilustración 22. Prueba sprint 1. Casos de Prueba_
 
-#### Quedando el testeo con un 75% Aprobado y un 25% fallido
+### Quedando el testeo con un 75% Aprobado y un 25% fallido
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail16.png)
 _Ilustración 23. Prueba sprint 1. Resultado del Testeo_
