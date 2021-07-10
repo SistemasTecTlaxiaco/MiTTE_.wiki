@@ -39,7 +39,7 @@ _Ilustración 8. Prueba sprint 1. Logueo de usuario_
 _Ilustración 9. Prueba sprint 1. Registro del usuario_
 
 ### Prueba del modal de recuperación
-![]( https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/prueba1-1.png)
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Recuperacion-contrase%C3%B1a.jpeg)
 _Ilustración 10. Prueba sprint 1. Registro de Contraseña del usuario_
 
 ## PRUEBAS EN TEST RAIL
@@ -64,3 +64,8 @@ _Ilustración 14. Prueba sprint 1. Prueba Registro usuario 1_
 #### Para ello rellenamos los campos de Registro de Usuario
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail5.png)
 _Ilustración 15. Prueba sprint 1. Prueba Registro usuario 2_
+
+#### Agregamos el resultado, definiendo el estado de la prueba, agregándole un comentario
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail6.png)
+_Ilustración 16. Prueba sprint 1. Prueba Agregar resultado_
+
