@@ -2,32 +2,31 @@
 
 ## Diseño de sistema de logueo
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/sprint1-dise%C3%B1o1.png)
-diseño del login
 _Ilustración 1. Diseño de pagina de logueo_
 
 ### diseño del formulario de registro
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/prueba2.png)
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/sprint1-dise%C3%B1o2.png)
 _Ilustración 2. Diseño de formulario de registro_
 
-aqui va la imagen de diseño 2-2
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/dise%C3%B1o2-2.png)
 _Ilustración 3. Diseño de pagina de logueo_
 
 ### diseño de la recuperación de la contraseña
-aqui va imagen de diseño 3.
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/sprint1-dise%C3%B1o3.png)
 _Ilustración 4. diseño del modal para la recuperación de la contraseña_
 ***
 ## Codificación del sistema de logueo
 
 ### Código correspondiente a la vista del login
-aqui va imagen de código 1.
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Codificacion%20vista%20login.png)
 _Ilustración 5. Codificación de la vista de logueo_
 
 ### Código correspondiente a la vista del registro
-aqui va imagen de código 2.
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/COdificacion%20vista%20registro.png)
 _Ilustración 6. Codificación de la vista del registro_
 
 ### Código correspondiente al modal del formulario de recuperación 
-aqui va imagen de código 3.
+https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/codificacion%20modal.png
 _Ilustración 7. Codificación del modal para la recuperación de la contraseña_
 ***
 ## PRUEBA 
