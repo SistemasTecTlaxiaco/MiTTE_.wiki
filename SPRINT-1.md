@@ -1,7 +1,7 @@
 # SPRINT 1
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/commit/3fdae09041a2ef87dc893f52637ac66ce15dc325)
+
 ## Diseño de sistema de logueo
-***
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/sprint1-dise%C3%B1o1.png)
 diseño del login
 aqui va imagen de diseño 1.
 _Ilustración 1. Diseño de pagina de logueo_
