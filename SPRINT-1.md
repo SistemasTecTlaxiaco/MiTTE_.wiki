@@ -26,7 +26,7 @@ _Ilustración 5. Codificación de la vista de logueo_
 _Ilustración 6. Codificación de la vista del registro_
 
 ### Código correspondiente al modal del formulario de recuperación 
-https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/codificacion%20modal.png
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/codificacion%20modal.png)
 _Ilustración 7. Codificación del modal para la recuperación de la contraseña_
 ***
 ## PRUEBA 
