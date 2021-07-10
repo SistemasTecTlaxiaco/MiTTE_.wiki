@@ -91,8 +91,8 @@ _Ilustración 20. Prueba sprint 1. Prueba 2 Ha fallado_
 
 #### Agregamos otros dos casos de Pruebas del Logue y Recuperación de Contraseña
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail12.png)
-_Ilustración 20. Prueba sprint 1. Casos de Prueba
+_Ilustración 20. Prueba sprint 1. Casos de Prueba_
 
 #### Quedando el testeo con un 75% Aprobado y un 25% fallido
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail16.png)
-_Ilustración 20. Prueba sprint 1. Resultado del Testeo
+_Ilustración 20. Prueba sprint 1. Resultado del Testeo_
