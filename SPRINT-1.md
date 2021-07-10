@@ -3,11 +3,10 @@
 ## Diseño de sistema de logueo
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/sprint1-dise%C3%B1o1.png)
 diseño del login
-aqui va imagen de diseño 1.
 _Ilustración 1. Diseño de pagina de logueo_
 
 ### diseño del formulario de registro
-aqui va imagen de diseño 2.
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/prueba2.png)
 _Ilustración 2. Diseño de formulario de registro_
 
 aqui va la imagen de diseño 2-2
