@@ -4,14 +4,14 @@
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/sprint1-dise%C3%B1o1.png)
 _Ilustración 1. Diseño de pagina de logueo_
 
-### diseño del formulario de registro
+### Diseño del formulario de registro
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/sprint1-dise%C3%B1o2.png)
 _Ilustración 2. Diseño de formulario de registro_
 
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/dise%C3%B1o2-2.png)
 _Ilustración 3. Diseño de pagina de logueo_
 
-### diseño de la recuperación de la contraseña
+### Diseño de la recuperación de la contraseña
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/sprint1-dise%C3%B1o3.png)
 _Ilustración 4. diseño del modal para la recuperación de la contraseña_
 ***
@@ -30,15 +30,15 @@ _Ilustración 6. Codificación de la vista del registro_
 _Ilustración 7. Codificación del modal para la recuperación de la contraseña_
 ***
 ## PRUEBA 
-### prueba de la pagina de logueo
+### Prueba de la pagina de logueo
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/prueba1.png)
 _Ilustración 8. Prueba sprint 1. Logueo de usuario_
 
-### prueba de la pagina de registro
+### Prueba de la pagina de registro
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/prueba2.png)
 _Ilustración 9. Prueba sprint 1. Registro del usuario_
 
-### prueba del modal de recuperación
+### Prueba del modal de recuperación
 ![]( https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/prueba1-1.png)
 _Ilustración 10. Prueba sprint 1. Registro de Contraseña del usuario_
 
@@ -47,3 +47,7 @@ TestRail es una solución de gestión de casos de prueba para aseguramiento de l
 
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail.png)
 _Ilustración 11. Prueba sprint 1. Test Rail_
+
+### Creación de cuenta en Test Rail
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail2.png)
+_Ilustración 12. Prueba sprint 1. Registro de cuenta en Test Rail_
