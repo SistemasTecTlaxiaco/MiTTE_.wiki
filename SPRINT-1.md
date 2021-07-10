@@ -1,5 +1,5 @@
 # SPRINT 1
-*** ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/commit/3fdae09041a2ef87dc893f52637ac66ce15dc325)
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/commit/3fdae09041a2ef87dc893f52637ac66ce15dc325)
 ## Diseño de sistema de logueo
 ***
 diseño del login
