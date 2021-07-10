@@ -89,7 +89,7 @@ _Ilustración 20. Prueba sprint 1. Prueba Agregar resultado_
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail11.png)
 _Ilustración 21. Prueba sprint 1. Prueba 2 Ha fallado_
 
-#### Agregamos otros dos casos de Pruebas del Logue y Recuperación de Contraseña
+#### Agregamos otros dos casos de Pruebas del Logueo y Recuperación de Contraseña
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail12.png)
 _Ilustración 22. Prueba sprint 1. Casos de Prueba_
 
