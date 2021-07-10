@@ -31,15 +31,15 @@ _Ilustración 7. Codificación del modal para la recuperación de la contraseña
 ***
 ## PRUEBA 
 ### prueba de la pagina de logueo
-IMAGEN
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/prueba1.png)
 _Ilustración 8. Prueba sprint 1. Logueo de usuario_
 
 ### prueba de la pagina de registro
-IMAGEN
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/prueba2.png)
 _Ilustración 9. Prueba sprint 1. Registro del usuario_
 
 ### prueba del modal de recuperación
- IMAGEN
+![]( https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/prueba1-1.png)
 _Ilustración 10. Prueba sprint 1. Registro de Contraseña del usuario_
 
 ## PRUEBAS EN TEST RAIL
