@@ -43,3 +43,5 @@ _Ilustración 9. Prueba sprint 1. Registro del usuario_
 _Ilustración 10. Prueba sprint 1. Registro de Contraseña del usuario_
 
 ## PRUEBAS EN TEST RAIL
+TestRail es una solución de gestión de casos de prueba para aseguramiento de la calidad (QA) y equipos de desarrollo, que está diseñada para ayudar a los usuarios a organizar, gestionar y rastrear el proceso de prueba del software de la empresa.
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail.png)
