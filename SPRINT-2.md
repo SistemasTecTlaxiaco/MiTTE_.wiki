@@ -1,6 +1,6 @@
 # SPRINT 2
 
-## Diseño de panel principal y pestañas. 
+## FASE 1. Diseño de panel principal y pestañas. 
 #### Diseño correspondiente a la pagina principal y pestañas (posgrados, investigaciones y proyectos).
 En la siguiente ilustración se puede apreciar el diseño y la apariencia de la pagina principal de nuestro sistema, en la cual se procederá a realizar las pruebas en la siguiente fase del sprint
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/dise%C3%B1o1-sprint2.png)
@@ -12,7 +12,7 @@ En la siguiente ilustración se puede apreciar el diseño que se le otorgo a la 
 _Ilustración 2. Diseño de pagina "subir archivos"_
 
 ***
-## Codificación del panel principal y pestañas
+## FASE 2. Codificación del panel principal y pestañas
 
 ### Código correspondiente a la vista del modulo "principal".(misma estructura que las pestañas: investigación, posgrados y proyectos)
 Se codifico la vista de la pagina principal en un lapso máximo de 6 días para cumplir con tiempos programados en el sprint 2. El equipo de desarrollo se dividió en dos para la codificación de otras paginas.
@@ -25,7 +25,7 @@ de la misma manera se codifico la vista de la pagina "subir archivos" en un laps
 _Ilustración 6. Codificación de la vista "subir archivos"_
 ***
 
-## PRUEBAS
+## FASE 3. PRUEBAS
 ### Prueba de la pagina principal y pestañas del menú
 Después de la codificación se realizaron las pruebas pertinentes, se comenzó probando la pagina principal, en la que se obtuvieron resultados positivos.
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/prueba1-sprint2.png)
