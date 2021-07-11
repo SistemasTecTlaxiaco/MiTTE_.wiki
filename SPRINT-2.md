@@ -90,3 +90,15 @@ _Ilustración 20. Sprint 2. Finalización del caso de prueba_
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/Captura%20de%20pantalla%20(2496).png)
 _Ilustración 21. Sprint 2. Resultado de los test de este sprint_
 
+# Presentación con el cliente
+
+### Segunda presentación con el cliente
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/e5d5ddb8ae31dfd302197313e9be2bf2a0aff44f/Wiki-imagenes/Presentacion3.PNG)
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/e5d5ddb8ae31dfd302197313e9be2bf2a0aff44f/Wiki-imagenes/Presentacion4.PNG)
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/e5d5ddb8ae31dfd302197313e9be2bf2a0aff44f/Wiki-imagenes/Presentacion5.PNG)
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/e5d5ddb8ae31dfd302197313e9be2bf2a0aff44f/Wiki-imagenes/Presentacion6.PNG)
+
