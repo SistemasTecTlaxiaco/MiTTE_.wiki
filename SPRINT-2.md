@@ -102,8 +102,6 @@ _Ilustración 21. Sprint 2. Resultado de los test de este sprint_
 
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/e5d5ddb8ae31dfd302197313e9be2bf2a0aff44f/Wiki-imagenes/Presentacion6.PNG)
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/1d2f424e08d7f817d73a2ac414dd4c4c52cfc380/Wiki-imagenes/Presentacion7.PNG)
-
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/1d2f424e08d7f817d73a2ac414dd4c4c52cfc380/Wiki-imagenes/Presentacion8.PNG)
 
 _Ilustración 22. Sprint 2. Integrantes del equipo_
