@@ -96,3 +96,11 @@ _Ilustración 22. Prueba sprint 1. Casos de Prueba_
 ### Quedando el testeo con un 75% Aprobado y un 25% fallido
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/rail16.png)
 _Ilustración 23. Prueba sprint 1. Resultado del Testeo_
+
+# Presentación con el cliente
+
+### Presentación 1:
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/e5d5ddb8ae31dfd302197313e9be2bf2a0aff44f/Wiki-imagenes/Presentacion1.PNG)
+
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/e5d5ddb8ae31dfd302197313e9be2bf2a0aff44f/Wiki-imagenes/Presentacion2.PNG)
