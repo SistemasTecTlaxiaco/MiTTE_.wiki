@@ -7,6 +7,7 @@
 ##  [LISTA DE TABLAS](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/LISTA-DE-TABLAS)
 ##  [PARTICIPANTES DEL PROYECTO](https://SistemasTecTlaxiaco/MiTTE_/wiki/PATICIPANTES-DEL-PROYECTO)
 ##  [OBJETIVOS DEL SISTEMA](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/OBJETIVOS-DEL-SISTEMA)
+## [CONTRATO DE INICIO DE LANZAMIENTO DEL EQUIPO DE DESARROLLO](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/Contrato-de-lanzamiento-del-equipo-de-desarrollo)
 ##  [ITEM DE REQUERIMIENTOS DEL SISTEMA](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/ART%C3%8DCULO-DE-LOS-REQUERIMIENTOS-DEL-SISTEMA)
 ##  [OBJETIVOS DEL SISTEMA](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/OBJETIVOS-DEL-SISTEMA)
 ##  [REQUISITOS DE INFORMACION](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/REQUISITOS-DE-ALMACENAMIENTO-DE-INFORMACION)
