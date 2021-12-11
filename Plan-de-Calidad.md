@@ -30,3 +30,14 @@ organizaciones.
 ## Contenido
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/desarrollo/Wiki-imagenes/1%20Plan%20de%20calidad.PNG)
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/desarrollo/Wiki-imagenes/2%20Plan%20de%20calidad.PNG)
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/desarrollo/Wiki-imagenes/3%20Plan%20de%20calidad.PNG)
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/desarrollo/Wiki-imagenes/4%20Plan%20de%20calidad.PNG)
+
+## Participantes del equipo
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/desarrollo/Wiki-imagenes/5%20Plan%20de%20calidad.PNG)
+
+## Desarrollo
+Diseñar el grafo de registro de nuevos archivos para calcular la complejidad 
+por medio de la técnica de las regiones y determinar el número de caminos 
+que ejecuta el registro de archivos.
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/desarrollo/Wiki-imagenes/6%20Plan%20de%20calidad.PNG)
