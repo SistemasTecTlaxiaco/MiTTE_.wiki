@@ -63,7 +63,7 @@ proyecto.
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/2679f7dfa3ea543418c357d361ca3d76d178f3db/Wiki-imagenes/costos/11.png)
 
 12. El presupuesto total del proyecto es de:
-https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/2679f7dfa3ea543418c357d361ca3d76d178f3db/Wiki-imagenes/costos/12.png
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/2679f7dfa3ea543418c357d361ca3d76d178f3db/Wiki-imagenes/costos/12.png)
 
 
 
