@@ -28,4 +28,4 @@ organizaciones.
 3. GitHub
 
 ## Contenido
- 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/desarrollo/Wiki-imagenes/1%20Plan%20de%20calidad.PNG)
