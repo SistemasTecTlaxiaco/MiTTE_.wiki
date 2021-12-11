@@ -29,3 +29,4 @@ organizaciones.
 
 ## Contenido
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/desarrollo/Wiki-imagenes/1%20Plan%20de%20calidad.PNG)
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/desarrollo/Wiki-imagenes/2%20Plan%20de%20calidad.PNG)
