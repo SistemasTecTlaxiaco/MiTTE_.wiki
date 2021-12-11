@@ -1,1 +1,1 @@
-*
+# Plan de calidad
