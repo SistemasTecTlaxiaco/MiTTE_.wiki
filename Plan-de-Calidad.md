@@ -46,14 +46,15 @@ Utilizar las fórmulas matemáticas para determinar la complejidad ciclomática
 y determinar cuántos casos de prueba se debe hacer al login.
 2.- Fórmula clásica para el cálculo de la complejidad ciclomática 
 𝑉(𝐺) = 𝑎 − 𝑛 + 2
-• VG=complejidad ciclomática       A=20
-• A=Arco entre los nodos           N=18
-• N=Número de nodos.
-𝑉(𝐺) = 𝑎 − 𝑛 + 2
-𝑉(𝐺) = 20 − 18 + 2
-𝑉(𝐺) = 2 + 2
-𝑉(𝐺) = 4
-Conclusión
+* VG=complejidad ciclomática       * A=20
+* A=Arco entre los nodos           * N=18
+* N=Número de nodos.
+* 𝑉(𝐺) = 𝑎 − 𝑛 + 2
+* 𝑉(𝐺) = 20 − 18 + 2
+* 𝑉(𝐺) = 2 + 2
+* 𝑉(𝐺) = 4
+
+## Conclusión
 Durante el desarrollo de esta práctica se llegó a la conclusión de que la gestión de 
 la calidad del proyecto está conformada por tres procesos muy importantes. En todo 
 proyecto es necesario aplicar procesos de calidad para satisfacción de los usuarios 
