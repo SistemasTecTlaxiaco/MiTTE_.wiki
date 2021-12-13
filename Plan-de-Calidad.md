@@ -41,3 +41,30 @@ Diseñar el grafo de registro de nuevos archivos para calcular la complejidad
 por medio de la técnica de las regiones y determinar el número de caminos 
 que ejecuta el registro de archivos.
 ![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/desarrollo/Wiki-imagenes/6%20Plan%20de%20calidad.PNG)
+
+Utilizar las fórmulas matemáticas para determinar la complejidad ciclomática 
+y determinar cuántos casos de prueba se debe hacer al login.
+2.- Fórmula clásica para el cálculo de la complejidad ciclomática 
+𝑉(𝐺) = 𝑎 − 𝑛 + 2
+• VG=complejidad ciclomática       A=20
+• A=Arco entre los nodos           N=18
+• N=Número de nodos.
+𝑉(𝐺) = 𝑎 − 𝑛 + 2
+𝑉(𝐺) = 20 − 18 + 2
+𝑉(𝐺) = 2 + 2
+𝑉(𝐺) = 4
+Conclusión
+Durante el desarrollo de esta práctica se llegó a la conclusión de que la gestión de 
+la calidad del proyecto está conformada por tres procesos muy importantes. En todo 
+proyecto es necesario aplicar procesos de calidad para satisfacción de los usuarios 
+finales, sin calidad un producto o servicio no genera ningún beneficio, las 
+herramientas y técnicas de gestión de calidad del proyecto son de gran ayuda para 
+determinar si un producto tiene o no calidad.
+La complejidad ciclomática se basa en el recuento del número de caminos lógicos 
+individuales contenidos en un programa. Para calcular la complejidad del software, 
+Thomas McCabe utilizó la teoría y flujo de grafos. Para hallar la complejidad 
+ciclomática, el programa se representa como un grafo, y cada instrucción que 
+contiene, un nodo del grafo. Las posibles vías de ejecución a partir de una
+instrucción (nodo) se representan en el grafo como aristas. Sin duda el indicador 
+menos conocido y más práctico para medir de forma estimada la calidad de nuestro 
+código.
