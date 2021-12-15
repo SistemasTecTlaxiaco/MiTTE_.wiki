@@ -5,7 +5,7 @@ Y EN CALIDAD DE DESARROLLADORES:
 JACIEL GARCÍA SANTIAGO, ANTONIO CRUZ CHAVEZ, MARCOS JONATHAN GARCÍA NUÑEZ, DAVID JUAN FERIA ORTIZ con domicilio de; Heroica ciudad de Tlaxiaco, Oaxaca.
 
 MANIFIESTAN
-De acuerdo a las necesidades que presenta el cliente, ByteCiTy  desarrolla módulos y componentes que garantizarán la obtención de los mejores beneficios para el desarrollo del sistema proporcionando al usuario la obtención de un servicio satisfactorio.
+De acuerdo a las necesidades que presenta el cliente, ByteCity  desarrolla módulos y componentes que garantizarán la obtención de los mejores beneficios para el desarrollo del sistema proporcionando al usuario la obtención de un servicio satisfactorio.
 
 DECLARACIONES
 I.- Que los desarrolladores disponen de los conocimientos y medios necesarios para diseño y codificación de aplicaciones o programas informáticos.
@@ -16,15 +16,13 @@ Ambas partes, conociendo el contenido de las declaraciones vertidas con anterior
 CLAUSULAS
 PRIMERA: OBJETO.
 Es objeto del presente contrato es consolidar la producción de un sistema software para la cual el cliente enmarca el compromiso con el equipo de desarrollo para verse obligados a desarrollar el 70% del sistema.
-el objetivo del sistema será proporcionar al cliente un acceso seguro e interactuar con el sistema con los diferentes servicios que posee el sistema de restauran para ello:
+El objetivo del sistema será proporcionar al cliente un acceso seguro e interactuar con el sistema con los diferentes servicios que posee el sistema de restauran para ello:
 * Registro del usuario mediante usuario y una contraseña.
 * Apartado para sugerencias de los usuarios.
 * Estadísticas del sistema.
 * Recomendaciones del personal.
-* Ubicación.
-* Reservaciones.
-* Información del personal.
-* Información del dueño.
+* Alojamiento de archivos.
+* Compartir archivo.
 
 Características
 * El sistema se adaptará a pantallas de tamaño mediano y grande.
