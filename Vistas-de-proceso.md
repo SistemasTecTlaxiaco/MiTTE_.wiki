@@ -12,4 +12,6 @@
 ### Las vistas de la arquitectura se muestran en el Documento de arquitectura de software. Se puede añadir vistas diferentes, como una vista de seguridad, para representar otros aspectos específicos de la arquitectura de software.
 ### Vista de proceso: La vista de proceso trata los aspectos dinámicos del sistema, explica los procesos de sistema y cómo se comunican. Se enfoca en el comportamiento del sistema en tiempo de ejecución. La vista considera aspectos de concurrencia, distribución, rendimiento, escalabilidad. En UML se utiliza el Diagrama de Actividad para representar esta vista.
 
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/main/Wiki-imagenes/24.jpg)
+
 
