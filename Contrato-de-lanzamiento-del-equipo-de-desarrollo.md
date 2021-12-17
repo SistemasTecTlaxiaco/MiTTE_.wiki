@@ -70,4 +70,4 @@ SEXTA: PROTECCION DE DATOS. En cumplimiento con las normativas de protección de
 
 SEPTIMA: LUGAR DE EJECUCIÓN: Las clausulas utilizados en el presente contrato son meramente demostrativos, ya que nos sirven para guiar sobre el contenido de las mismas. Bajo ninguna circunstancia se tomarán dichos encabezados como un texto explicativo y mucho menos limitado. En prueba de conformidad con todos y cada uno de los extremos recogidos en este contrato, firman en común acuerdo ambas partes en La heroica ciudad de Tlaxiaco Oaxaca a 15/12/2021.
 
-![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/c749c80c79300fcba136f33842bae36691289a52/imagen/tra.png)
+![](https://github.com/SistemasTecTlaxiaco/MiTTE_/blob/c7afcf486ebe2fc2c3a3308cf64bac0fcfff8356/Wiki-imagenes/costos/tra.png)
