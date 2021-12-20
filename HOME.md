@@ -18,6 +18,6 @@ Si está buscando más información sobre el uso de nuestra Aplicación, consult
 | [David Juan Feria Ortiz](https://github.com/DavidFeria01)    | Tester :mag: |
 
 ### Link del sistema:
-[MiTTE](https://sistemamitte.herokuapp.com/posgrados)
+[MiTTE](https://sistemamitte.herokuapp.com/)
 ***
 ***Sé un criterio de calidad. Algunas personas no están acostumbradas a un ambiente donde se espera la excelencia. ~Steve Jobs***
