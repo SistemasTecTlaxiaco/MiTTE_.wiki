@@ -36,3 +36,7 @@
 ## [SPRINT 1](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/SPRINT-1)
 ## [SPRINT 2](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/SPRINT-2)
 ## [SPRINT 3](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/SPRINT-3)
+## [SPRINT 4](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/SPRINT-4)
+## [CONCLUSIÒN](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/Conclusi%C3%B3n)
+## [ANEXOS CIERRE (ACTA DE ACUERDO DE LAS REUNIONES)](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/Anexos-Cierre-(Acta-de-acuerdo-de-las-reuniones))
+## [ACRONIMOS](https://github.com/SistemasTecTlaxiaco/MiTTE_/wiki/ACRONIMOS)
